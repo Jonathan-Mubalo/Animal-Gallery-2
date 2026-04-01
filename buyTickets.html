@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <title>Buy tickets</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,">
+  </head>
+  <body style="border:4px solid black;
+               border-radius:12px;
+               background-color:darkolivegreen;
+               padding:10px;
+               margin:2px;">
+    <div>
+           <ul style="list-style-type:none;overflow:none;"><nav>
+    <li style="border:3px solid black;
+    padding:10px 5px;display:inline;border-radius:5px;background-color:lightgreen;"
+    ><a href="./index.html">Home</a></li>
+    <li style="border:3px solid black;
+    padding:10px 5px;display:inline;border-radius:5px;background-color:lightgreen;"><a href="./aboutUs.html">About us</a></li>
+   <li style="display:inline;border:3px solid black;
+    padding:10px 5px;border-radius:5px;background-color:lightgreen;"><a href="./animalsPage.html">Animal Gallery</a></li>
+    <li style="display:inline;border:3px solid black;
+    padding:10px 5px;border-radius:5px;background-color:lightgreen;"><a href="./buyTickets.html">Buy tickets</a></li>
+    <li style="display:inline;border:3px solid black;
+    padding:10px 5px;border-radius:5px;background-color:lightgreen;"><a href="./contactUs.html">Contact us</a></li>
+    </ul>
+    </div>
+    
+    <div>
+      <h1><strong>Ticket prices</strong></h1>
+      <p>Adults:R100
+      <br/>
+      Kids:R70</p>
+      </div>
+      
+      <br/>
+      
+      <div>
+      <form action="./buyTicketsReception.html">
+        
+        <p><strong>1.On which day would you like to visit us?</strong></p>
+        
+        <input type="radio" name="purchaseDay" value="Mon"/>
+        <label for="purchaseDay">MONDAY</label>
+        <br/>
+        <input type="radio" name="purchaseDay" value="Tue"/>
+        <label for="purchaseDay">TUESDAY</label>
+        <br/>
+        <input type="radio" name="purchaseDay" value="Wed"/>
+        <label for="purchaseDay">WEDNESDAY</label>
+        <br/>
+        <input type="radio" name="purchaseDay" value="Thur"/>
+        <label for="purchaseDay">THURSDAY</label>
+        <br/>
+        <input type="radio" name="purchaseDay" value="Fri"/>
+        <label for="purchaseDay">FRIDAY</label>
+        <br/>
+        <input type="radio" name="purchaseDay" value="Sat"/>
+        <label for="purchaseDay">SATURDAY</label>
+        <br/>
+        <input type="radio" name="purchaseDay" value="Sun"/>
+        <label for="purchaseDay">SUNDAY</label>
+        <br/>
+        <br/>
+        
+        <p><strong>2.How many <strong>kids</strong> tickets would you want to purchase?</strong></p>
+        
+        <input type="radio" name="purchaseKids" value="none"/>
+        <label for:"purchaseKids">None</label>
+        <br/>
+        <input type="radio" name="purchaseKids" value="1"/>
+        <label for:"purchaseKids">1</label>
+        <br/>
+        <input type="radio" name="purchaseKids" value="2"/>
+        <label for:"purchaseKids">2</label>
+        <br/>
+        <input type="radio" name="purchaseKids" value="3"/>
+        <label for:"purchaseKids">3</label>
+        <br/>
+        <input type="radio" name="purchaseKids" value="4"/>
+        <label for:"purchaseKids">4</label>
+        <br/>
+        <br/>
+        
+        <p><strong>3.How many <strong>adults</strong> tickets would you want to purchase?</strong></p>
+        
+        <input type="radio" name="purchaseadults" value="none"/>
+        <label for:"purchaseadults">None</label>
+        <br/>
+         <input type="radio" name="purchaseadults" value="1"/>
+        <label for:"purchaseadults">1</label>
+        <br/>
+         <input type="radio" name="purchaseadults" value="2"/>
+        <label for:"purchaseadults">2</label>
+        <br/>
+         <input type="radio" name="purchaseadults" value="3"/>
+        <label for:"purchaseadults">3</label>
+        <br/>
+         <input type="radio" name="purchaseadults" value="4"/>
+        <label for:"purchaseadults">4</label>
+        <br/>
+        
+        <p><strong>4.Enter banking details.</strong></p>
+        
+        <label for="cardNumber">Enter card number.</label>
+        <br/>
+        <input type="number" name="cardNumber" value="" required>
+        <br/>
+        <label for="cardPin">Enter card pin.</label>
+        <br/>
+        <input type="number" name="cardPin" value="" required>
+        <br/>
+      <label for="cardCVV">Enter card CVV pin.</label>
+      <br/>
+        <input type="number" name="cardCVV" value="" required minlength="3" maxlength="3">
+        <br/>
+        
+        <p><strong>5.Please enter email which purchase receipt will be sent to.</strong></p>
+        
+        <label for="purchaseEmail">Enter email</label>
+        <br/>
+        <input type="email" name="purchaseEmail" placeholder="Enter email" required >
+        <br/>
+        <br/>
+        <label for="purchaseSubmit">Submit purchase</label>
+        <br/>
+          <input type="submit" name="purchaseSubmit" value="Submit purchase"/>
+      </form>
+    </div>
+  </body>
+</html>
